@@ -1,0 +1,97 @@
+LOCATOR DOCUMENT — SauceDemoShopTest
+=========================================
+
+TASK 1 — Home Page Verification
+
+Element : Logo (acts as H1)
+Locator : By.cssSelector("img[alt='Sauce Demo']")
+Reason  : No actual <h1> present. Logo alt text is stable and unique.
+
+Element : Sub-heading (H3)
+Locator : By.cssSelector("h3")
+Reason  : Only one h3 present on homepage
+
+Element : Navigation links
+Locator : By.cssSelector("nav ul li a")
+Reason  : Targets all nav links using hierarchical CSS structure.
+
+
+TASK 2 — About Us
+
+Element : About Us link
+Locator : By.linkText("About Us")
+Reason  : Exact visible text → most readable & stable.
+
+Element : Page heading
+Locator : By.tagName("h1")
+Reason  : Only one H1 → the fastest locator.
+
+Element : Breadcrumb
+Locator : By.cssSelector(".breadcrumbs")
+Reason  : Class-based locator is stable and reusable.
+
+Element : Page content
+Locator : By.tagName("body")
+Reason  : Used to validate presence of keyword "Sauce" globally.
+
+
+TASK 3 — Catalog Page
+
+Element : Catalog link
+Locator : By.linkText("Catalog")
+Reason  : Clear and stable navigation text.
+
+Element : Products list
+Locator : By.cssSelector("a[href*='/products/']")
+Reason  : Partial href match ensures all product links captured.
+
+Element : Sold Out labels
+Locator : By.xpath("//*[contains(text(),'Sold Out')]")
+Reason  : XPath used for text-based matching.
+
+Element : Grey Jacket link
+Locator : By.partialLinkText("Grey jacket")
+Reason  : Partial match improves flexibility.
+
+
+TASK 4 — Product Page
+
+Element : Product name
+Locator : By.tagName("h1")
+Reason  : Main heading uniquely identifies product.
+
+Element : Price
+Locator : By.cssSelector(".product-price")
+Reason  : Class-based targeting for price element.
+
+Element : Breadcrumb links
+Locator : By.cssSelector(".breadcrumbs a")
+Reason  : Selects only clickable breadcrumb items.
+
+Element : Add to cart button
+Locator : By.id("add")
+Reason  : ID is fastest and most reliable locator.
+
+
+TASK 5 — Navigation
+
+(No new locators used — browser navigation methods)
+
+
+TASK 6 — Header & Cart
+
+Element : Cart link
+Locator : By.partialLinkText("My Cart")
+Reason  : Handles dynamic count text (e.g., My Cart (0)).
+
+Element : Cart drawer
+Locator : By.cssSelector("a.toggle-drawer")
+Reason  : Class uniquely identifies cart toggle.
+
+Element : Empty cart message
+Locator : By.cssSelector("p.empty")
+Reason  : Specific class for empty state.
+
+Element : Login link
+Locator : By.linkText("Log In")
+Reason  : Exact text match → readable and stable.
